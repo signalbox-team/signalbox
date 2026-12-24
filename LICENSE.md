@@ -4,7 +4,7 @@ Copyright © 2026 Elran Shefer and Michael Tugendhaft. All rights reserved.
 
 Signalbox is proprietary software. It is licensed to you, not sold. By installing or using it you accept this agreement. If you don't accept it, don't install or use Signalbox.
 
-"Signalbox" means the official builds of the app published at github.com/signalbox-team, their updates, and the files that come with them. Anything in this repository that has a licence file of its own is covered by that licence instead. "We" means the copyright holders above.
+"Signalbox" means the official builds of the app published at github.com/signalbox-team, their updates, and the files that come with them. "We" means the copyright holders above.
 
 ## 1. What you may do
 
